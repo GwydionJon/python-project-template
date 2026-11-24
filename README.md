@@ -1,29 +1,45 @@
-# PLACEHOLDER
+# [PROJECT_NAME]
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+[![Documentation Status](https://img.shields.io/badge/docs-latest-blue.svg)](https://[GITHUB_USERNAME].github.io/[PROJECT_NAME]/)
+
+[![Python Version](https://img.shields.io/pypi/pyversions/PLACEHOLDER.svg)](https://pypi.org/project/PLACEHOLDER/)
+
+## Overview
+
+[PROJECT_DESCRIPTION]
+
 ## Installation
 
-The Python package `PLACEHOLDER` can be installed from PyPI:
+The Python package `[PROJECT_NAME]` can be installed from PyPI:
 
-```
-python -m pip install PLACEHOLDER
+```bash
+python -m pip install [PROJECT_NAME]
 ```
 
 ## Development installation
 
-If you want to contribute to the development of `PLACEHOLDER`, we recommend
+If you want to contribute to the development of `[PROJECT_NAME]`, we recommend
 the following editable installation from this repository:
 
-```
-python -m pip install --editable .[tests]
+```bash
+python -m pip install --editable .[tests,docs,dev]
 ```
 
 Having done so, the test suite can be run using `pytest`:
 
-```
+```bash
 python -m pytest
 ```
+
+## Documentation
+
+Full documentation is available at [https://[GITHUB_USERNAME].github.io/[PROJECT_NAME]/](https://[GITHUB_USERNAME].github.io/[PROJECT_NAME]/).
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
 
 ## Acknowledgments
 
