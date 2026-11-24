@@ -12,6 +12,15 @@ repos:
     hooks:
       - id: black
 
+  # Security tools
+  - repo: https://github.com/Yelp/detect-secrets
+    rev: v1.5.0
+    hooks:
+      # Detect secrets in code (run `detect-secrets scan > .secrets.baseline`
+      # and `detect-secrets audit .secrets.baseline` before first commit)
+      - id: detect-secrets
+        args: [ --baseline, .secrets.baseline ]
+
   # Add some general purpose useful hooks
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
@@ -26,3 +35,6 @@ repos:
       - id: check-toml
       # Unify file endings
       - id: end-of-file-fixer
+      # Check for common file naming issues
+      - id: no-commit-to-branch
+        args: [ --branch, main ]

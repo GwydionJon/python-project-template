@@ -2,7 +2,7 @@ name: PLACEHOLDER
 channels:
   - conda-forge
 dependencies:
-  - python=3.13
+  - python=3.10
   - pip
   # Runtime dependencies, keep in sync with pyproject.toml
   - numpy
@@ -10,9 +10,11 @@ dependencies:
   - matplotlib
   # Development tools
   - pytest
+  - pytest-xdist
+  - hypothesis
   - pytest-cov
   - black
   - ruff
   - pre-commit
   - pip:
-      - -e .[tests,docs]
+      - -e .[tests,docs,dev]

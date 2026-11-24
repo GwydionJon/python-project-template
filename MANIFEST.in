@@ -1,0 +1,19 @@
+# Include all Python files
+include *.py
+
+# Include documentation
+include doc/*.rst
+include doc/*.md
+
+# Include configuration files
+include pyproject.toml
+
+# Include tests
+include tests/*.py
+
+# Include license and README
+include LICENSE.md
+include README.md
+
+# Include package data
+recursive-include src/PLACEHOLDER *.py
